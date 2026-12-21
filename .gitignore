@@ -1,0 +1,23 @@
+# 参考仓库克隆（不纳入本仓库版本管理）
+_ref_xinxin/
+
+# 系统与编辑器
+Thumbs.db
+Desktop.ini
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# 设计临时与中间文件
+~$*
+*.tmp
+*.bak
+*~
+导出预览/
+临时稿/
+
+# 大体积原始素材（按需放开）
+# *.psd
+# *.blend
+# *.c4d
