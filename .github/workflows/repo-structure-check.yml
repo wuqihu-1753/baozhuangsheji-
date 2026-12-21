@@ -26,8 +26,8 @@ jobs:
           done
           test -f '05-VSCF视觉风格克隆/03-风格库/00-风格库索引.md'
           test -f '05-VSCF视觉风格克隆/03-风格库/风格档案模板.md'
-          test -d '10-白酒包装设计项目'
-          test -f '10-白酒包装设计项目/00-项目索引与建档规范.md'
+          test -d '12-白酒包装设计项目'
+          test -f '12-白酒包装设计项目/00-项目索引与建档规范.md'
           test -d '维护工具'
           test -f '维护工具/check_repo.py'
           test -f '维护工具/当前规范文件.json'

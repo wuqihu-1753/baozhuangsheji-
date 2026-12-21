@@ -22,7 +22,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 REQUIRED_FILES = [
     "09-品牌叙事与瓶盒协同/README.md",
-    "10-白酒包装设计项目/项目模板/README.md",
+    "12-白酒包装设计项目/项目模板/README.md",
     "README.md",
     "CHANGELOG.md",
     "00-设计链路/01-跨系统配合链路.md",
@@ -47,7 +47,7 @@ REQUIRED_FILES = [
     "07-竞品与案例库/案例类型库/标签版面类型卡.md",
     "07-竞品与案例库/案例类型库/礼盒结构类型卡.md",
     "07-竞品与案例库/案例类型库/风格类型卡.md",
-    "10-白酒包装设计项目/00-项目索引与建档规范.md",
+    "12-白酒包装设计项目/00-项目索引与建档规范.md",
 ]
 
 REQUIRED_DIRS = [
@@ -61,9 +61,9 @@ REQUIRED_DIRS = [
     "07-竞品与案例库",
     "08-设计评估与人工门禁",
     "09-品牌叙事与瓶盒协同",
-    "10-白酒包装设计项目",
-    "11-法规与标准库",
-    "12-结构与刀版",
+    "12-白酒包装设计项目",
+    "10-法规与标准库",
+    "11-结构与刀版",
     "维护工具",
     "修订记录",
 ]
@@ -90,10 +90,10 @@ def check_manifest() -> list[str]:
         return [f"无法读取规范清单：{exc}"]
     if not isinstance(entries, list) or not all(isinstance(x, str) for x in entries):
         return ["规范清单应为路径数组"]
-    expected = {"README.md", "CHANGELOG.md", "10-白酒包装设计项目/00-项目索引与建档规范.md",
+    expected = {"README.md", "CHANGELOG.md", "12-白酒包装设计项目/00-项目索引与建档规范.md",
                 "维护工具/README.md", "维护工具/check_repo.py", "维护工具/当前规范文件.json"}
     modules = [d for d in REQUIRED_DIRS if re.match(r"^\d{2}-", d)]
-    for folder in modules + ["10-白酒包装设计项目/项目模板"]:
+    for folder in modules + ["12-白酒包装设计项目/项目模板"]:
         expected.update(p.relative_to(ROOT).as_posix() for p in (ROOT / folder).rglob("*")
                         if p.is_file() and p.suffix in {".md", ".json"})
     errors = [f"清单重复：{p}" for p, n in Counter(entries).items() if n > 1]
@@ -166,9 +166,9 @@ def check_archive() -> list[str]:
 
 
 CSV_SPECS = [
-    ("11-法规与标准库/标准索引.csv", "std_id", "STD-", True,
+    ("10-法规与标准库/标准索引.csv", "std_id", "STD-", True,
      ["code", "title", "status", "scope"]),
-    ("12-结构与刀版/结构索引.csv", "struct_id", "STRUCT-", True,
+    ("11-结构与刀版/结构索引.csv", "struct_id", "STRUCT-", True,
      ["family", "object", "confirmed"]),
     ("04-材料工艺与供应链/材料选型.csv", "mat_id", "MAT-", True,
      ["family", "candidate_use", "verify"]),
