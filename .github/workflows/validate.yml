@@ -14,3 +14,7 @@ jobs:
           python-version: "3.11"
       - name: Run repository checks
         run: python 维护工具/check_repo.py
+      - name: Recommend router self-test
+        run: python 维护工具/recommend_design.py --self-test
+      - name: SVG teaching assets check
+        run: python 维护工具/check_svg.py

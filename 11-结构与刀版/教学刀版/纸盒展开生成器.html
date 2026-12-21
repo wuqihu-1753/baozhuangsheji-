@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>管式折叠盒展开教学生成器 · 非生产刀模</title>
+<style>
+  :root { --cut:#c0392b; --crease:#1f6f8b; --ink:#1f2933; --muted:#667; --panel:#f4f8fb; --line:#d7e0e8; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif; color:var(--ink); background:#eef2f6; }
+  header { padding:16px 24px; background:#fff; border-bottom:1px solid var(--line); }
+  header h1 { margin:0 0 6px; font-size:18px; }
+  header p { margin:0; font-size:12.5px; color:var(--muted); line-height:1.6; }
+  .wrap { display:flex; gap:16px; padding:16px 24px; align-items:flex-start; flex-wrap:wrap; }
+  .controls { width:260px; background:#fff; border:1px solid var(--line); border-radius:10px; padding:16px; flex:0 0 auto; }
+  .controls h2 { font-size:14px; margin:0 0 12px; }
+  label { display:block; font-size:12.5px; margin-bottom:10px; }
+  label span { display:flex; justify-content:space-between; margin-bottom:4px; }
+  label b { font-weight:600; color:var(--crease); }
+  input[type=number] { width:100%; padding:7px 8px; border:1px solid var(--line); border-radius:6px; font-size:13px; }
+  .btns { display:flex; gap:8px; margin-top:12px; }
+  button { flex:1; padding:9px 8px; border:0; border-radius:7px; background:var(--crease); color:#fff; font-size:13px; cursor:pointer; }
+  button.secondary { background:#52606d; }
+  button:hover { filter:brightness(1.06); }
+  .legend { margin-top:14px; font-size:12px; line-height:1.9; color:var(--muted); }
+  .sw { display:inline-block; width:22px; height:0; vertical-align:middle; margin-right:6px; }
+  .sw.cut { border-top:2px solid var(--cut); }
+  .sw.crease { border-top:2px dashed var(--crease); }
+  .stage { flex:1 1 520px; min-width:320px; background:#fff; border:1px solid var(--line); border-radius:10px; padding:12px; overflow:auto; }
+  svg { width:100%; height:auto; display:block; }
+  .warn { margin-top:10px; padding:9px 11px; background:#fff7ed; border:1px solid #fed7aa; color:#9a3412; border-radius:7px; font-size:12px; line-height:1.6; }
+</style>
+</head>
+<body>
+<header>
+  <h1>管式折叠盒展开图 · 参数化教学示意生成器</h1>
+  <p>输入成品内尺寸与翼片高度，实时生成“粘口—正面—侧面—背面—侧面”的管式盒展开关系，标注切线/压线与 W/D/H。
+     所有几何均为<strong>比例示意</strong>，不含板厚补偿、插舌肩部、防尘翼斜角、锁底、齿刀与回弹系数，<strong>不能直接作为生产刀模</strong>；正式刀版以刀模厂/结构工程师签认文件为准。</p>
+</header>
+
+<div class="wrap">
+  <div class="controls">
+    <h2>参数（mm，教学占位）</h2>
+    <label><span>正面宽 W <b id="vW">80</b></span><input id="W" type="number" value="80" min="20" max="400" step="1"></label>
+    <label><span>侧面深 D <b id="vD">55</b></span><input id="D" type="number" value="55" min="15" max="300" step="1"></label>
+    <label><span>盒身高 H <b id="vH">180</b></span><input id="H" type="number" value="180" min="30" max="500" step="1"></label>
+    <label><span>粘口宽 G <b id="vG">15</b></span><input id="G" type="number" value="15" min="8" max="40" step="1"></label>
+    <label><span>插舌高 T <b id="vT">24</b></span><input id="T" type="number" value="24" min="8" max="80" step="1"></label>
+    <label><span>防尘翼高 F <b id="vF">18</b></span><input id="F" type="number" value="18" min="8" max="80" step="1"></label>
+    <div class="btns">
+      <button id="dl">导出 SVG</button>
+      <button id="print" class="secondary">打印 / PDF</button>
+    </div>
+    <div class="legend">
+      <div><span class="sw cut"></span>红实线：裁切外轮廓 CUT（示意）</div>
+      <div><span class="sw crease"></span>蓝虚线：折叠压线 CREASE（示意）</div>
+    </div>
+    <div class="warn">换瓶、换盖、换纸板厚度或内托后，需重算尺寸链并重新打白样；法定包装空隙率与工程配合余隙不是同一概念。</div>
+  </div>
+  <div class="stage">
+    <svg id="svg" xmlns="http://www.w3.org/2000/svg" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif"></svg>
+  </div>
+</div>
+
+<script>
+(function () {
+  var ids = ["W","D","H","G","T","F"];
+  var svg = document.getElementById("svg");
+  var CUT = "#c0392b", CREASE = "#1f6f8b", FILL = "#f4f8fb", INK = "#1f2933", MUTED = "#667085";
+
+  function num(id) { var v = parseFloat(document.getElementById(id).value); return isFinite(v) && v > 0 ? v : 0; }
+  function el(tag, attrs, text) {
+    var n = document.createElementNS("http://www.w3.org/2000/svg", tag);
+    for (var k in attrs) n.setAttribute(k, attrs[k]);
+    if (text != null) n.textContent = text;
+    return n;
+  }
+  function fmt(x){ return Math.round(x * 10) / 10; }
+
+  function dimH(g, x, y1, y2, label) { // 竖直尺寸（高度）
+    g.appendChild(el("line",{x1:x,y1:y1,x2:x,y2:y2,stroke:MUTED,"stroke-width":0.3}));
+    g.appendChild(el("line",{x1:x-2,y1:y1,x2:x+2,y2:y1,stroke:MUTED,"stroke-width":0.3}));
+    g.appendChild(el("line",{x1:x-2,y1:y2,x2:x+2,y2:y2,stroke:MUTED,"stroke-width":0.3}));
+    var t = el("text",{x:x-3,y:(y1+y2)/2,"text-anchor":"middle",fill:MUTED,"font-size":3.4,
+      transform:"rotate(-90 "+(x-3)+" "+((y1+y2)/2)+")"}, label);
+    g.appendChild(t);
+  }
+  function dimV(g, x1, x2, y, label) { // 水平尺寸（宽度）
+    g.appendChild(el("line",{x1:x1,y1:y,x2:x2,y2:y,stroke:MUTED,"stroke-width":0.3}));
+    g.appendChild(el("line",{x1:x1,y1:y-2,x2:x1,y2:y+2,stroke:MUTED,"stroke-width":0.3}));
+    g.appendChild(el("line",{x1:x2,y1:y-2,x2:x2,y2:y+2,stroke:MUTED,"stroke-width":0.3}));
+    g.appendChild(el("text",{x:(x1+x2)/2,y:y+3.6,"text-anchor":"middle",fill:MUTED,"font-size":3.2}, label));
+  }
+
+  // 翼片多边形：上/下，插舌或防尘翼
+  function wing(g, x, w, baseY, depth, kind, up) {
+    var sign = up ? -1 : 1;
+    var topY = baseY + sign * depth;
+    var insetTop = kind === "tuck" ? w * 0.18 : w * 0.28;
+    var insetBase = kind === "tuck" ? 0 : w * 0.04;
+    var pts;
+    if (up) {
+      pts = [[x+insetBase,baseY],[x+w-insetBase,baseY],[x+w-insetTop,topY],[x+insetTop,topY]];
+    } else {
+      pts = [[x+insetBase,baseY],[x+w-insetBase,baseY],[x+w-insetTop,topY],[x+insetTop,topY]];
+    }
+    g.appendChild(el("polygon",{
+      points: pts.map(function(p){return fmt(p[0])+","+fmt(p[1]);}).join(" "),
+      fill:FILL, stroke:CUT, "stroke-width":0.6, "stroke-linejoin":"round"
+    }));
+  }
+
+  function render() {
+    var W=num("W"),D=num("D"),H=num("H"),G=num("G"),T=num("T"),F=num("F");
+    ids.forEach(function(id){ document.getElementById("v"+id).textContent = document.getElementById(id).value; });
+    if ([W,D,H,G,T,F].some(function(v){return v<=0;})) return;
+
+    var M = 22;
+    var upper = Math.max(T,F);
+    var x0 = M;
+    var y0 = M + upper + 6;
+    var y1 = y0 + H;
+    var lower = upper;
+    var dimY = y1 + lower + 16;
+    var totalW = G + 2*W + 2*D;
+    var vw = totalW + 2*M + 14;
+    var vh = dimY + 18;
+
+    svg.setAttribute("viewBox","0 0 "+fmt(vw)+" "+fmt(vh));
+    svg.innerHTML = "";
+
+    var root = el("g",{});
+    svg.appendChild(root);
+
+    // 标题
+    root.appendChild(el("text",{x:M,y:12,fill:INK,"font-size":4.6,"font-weight":"700"},
+      "管式折叠盒展开示意（教学比例，非生产刀模）"));
+    root.appendChild(el("text",{x:M,y:17.5,fill:MUTED,"font-size":3.1},
+      "单位 mm · 粘口/插舌/防尘翼与板厚补偿均为占位，正式尺寸以刀模厂及结构签认为准"));
+
+    // 段：粘口 G，正面 W，侧面 D，背面 W，侧面 D
+    var segs = [
+      {w:G, name:"粘口", dim:"G", wing:null},
+      {w:W, name:"正面", dim:"W", wing:"tuck"},
+      {w:D, name:"侧面", dim:"D", wing:"dust"},
+      {w:W, name:"背面", dim:"W", wing:"tuck"},
+      {w:D, name:"侧面", dim:"D", wing:"dust"}
+    ];
+
+    var x = x0;
+    // 填充与翼片
+    segs.forEach(function(s){
+      root.appendChild(el("rect",{x:fmt(x),y:fmt(y0),width:fmt(s.w),height:fmt(H),fill:FILL,stroke:"none"}));
+      if (s.wing) {
+        var depth = s.wing === "tuck" ? T : F;
+        wing(root, x, s.w, y0, depth, s.wing, true);
+        wing(root, x, s.w, y1, depth, s.wing, false);
+      }
+      // 面板名
+      var fs = s.w < 22 ? 2.8 : 3.6;
+      root.appendChild(el("text",{x:fmt(x+s.w/2),y:fmt(y0+H/2-1), "text-anchor":"middle",fill:INK,"font-size":fs,"font-weight":"600"}, s.name));
+      root.appendChild(el("text",{x:fmt(x+s.w/2),y:fmt(y0+H/2+4.2),"text-anchor":"middle",fill:MUTED,"font-size":3.1}, s.dim));
+      x += s.w;
+    });
+    var xEnd = x;
+
+    // 上下折线（CREASE）：横贯五个面板
+    [y0,y1].forEach(function(y){
+      root.appendChild(el("line",{x1:x0,y1:fmt(y),x2:fmt(xEnd),y2:fmt(y),
+        stroke:CREASE,"stroke-width":0.5,"stroke-dasharray":"3 1.6"}));
+    });
+
+    // 竖向分界：外轮廓 CUT，段间 CREASE
+    x = x0;
+    root.appendChild(el("line",{x1:x0,y1:y0,x2:x0,y2:y1,stroke:CUT,"stroke-width":0.7}));
+    segs.forEach(function(s, i){
+      x += s.w;
+      var last = i === segs.length-1;
+      root.appendChild(el("line",{x1:fmt(x),y1:y0,x2:fmt(x),y2:y1,
+        stroke: last ? CUT : CREASE, "stroke-width": last?0.7:0.5,
+        "stroke-dasharray": last ? "none" : "3 1.6"}));
+    });
+
+    // 尺寸：左侧 H
+    dimH(root, x0-9, y0, y1, "H "+fmt(H));
+    // 底部分段宽度
+    x = x0;
+    segs.forEach(function(s){
+      dimV(root, x, x+s.w, dimY, s.dim+" "+fmt(s.w));
+      x += s.w;
+    });
+
+    // 图号栏
+    var tbY = vh-12;
+    root.appendChild(el("line",{x1:x0,y1:tbY,x2:xEnd,y2:tbY,stroke:"#cbd5e1","stroke-width":0.3}));
+    root.appendChild(el("text",{x:x0,y:tbY+4,fill:MUTED,"font-size":3},
+      "项目 PROJECT-xxxx　图号 DIE-TUBE-01_v01　比例 示意　日期 ____　设计 ____"));
+  }
+
+  ids.forEach(function(id){ document.getElementById(id).addEventListener("input", render); });
+  render();
+
+  document.getElementById("dl").addEventListener("click", function(){
+    var clone = svg.cloneNode(true);
+    clone.setAttribute("width","1100");
+    var data = new XMLSerializer().serializeToString(clone);
+    var blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n'+data], {type:"image/svg+xml;charset=utf-8"});
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "管式折叠盒展开示意_v01.svg";
+    a.click();
+    URL.revokeObjectURL(a.href);
+  });
+  document.getElementById("print").addEventListener("click", function(){ window.print(); });
+})();
+</script>
+</body>
+</html>
