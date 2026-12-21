@@ -1,0 +1,9 @@
+case_id,row_id,value,unit,field,source_locator,qualifier
+CASE-0026,L1-1,330,mL,单罐容量,Foodaily/FoodTalks,
+CASE-0026,L1-2,4.5,％vol,2022新款酒精度,Foodaily/新浪,初代约3度以实物为准
+CASE-0026,L1-3,铝制易拉罐,不适用,包装形态,品牌星球,
+CASE-0026,L1-4,超大书法晓醉与口味色块,不适用,标签视觉,公开产品图,
+CASE-0026,L1-5,浓香白酒为基底并含伏特加等,不适用,配料,FoodTalks,白酒添加量见产品页
+CASE-0026,L1-6,柠檬可乐香梨杨梅等口味,不适用,口味矩阵,新浪/Foodaily,
+CASE-0026,L1-7,4罐约29.8,元,参考价,Foodaily2022,现价待核
+CASE-0026,L1-8,碳酸灌装保质期12至18个月,不适用,工艺/保质期,FoodTalks/Foodaily,随版本不同

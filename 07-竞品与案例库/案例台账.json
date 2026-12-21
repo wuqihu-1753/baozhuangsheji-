@@ -381,6 +381,123 @@
         "https://m.jiemian.com/article/14167235.html"
       ],
       "pending": ["贡6/8/9与原洞藏对应及价格", "瓶身是否磨砂/喷涂与材质", "更名时间与官方公告", "盒型尺寸与包装切换库存"]
+    },
+    {
+      "case_id": "CASE-0023",
+      "name": "谷小酒米粒",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "谷小酒 · 多香型年轻数字化小酒",
+      "price_band": "历史约11.9元起/100ml小瓶（现价待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": ["01", "02", "03", "04", "05", "06"],
+      "file": "竞品案例/CASE-0023-谷小酒米粒.md",
+      "sources": [
+        "https://www.foodtalks.cn/news/exclusives/packaging_collection/8482",
+        "https://t.cj.sina.cn/articles/view/5803335909/159e7e0e502700l8da",
+        "https://view.inews.qq.com/k/20200901A0QFQH00",
+        "https://m.jiemian.com/article/2753545.html"
+      ],
+      "pending": ["现行主体价格与度数标准", "瓶体材质与模具工艺", "奖项与外观专利核验", "杯组套装与电商包装"]
+    },
+    {
+      "case_id": "CASE-0024",
+      "name": "粱大侠",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "粱大侠 · 年轻侠文化高粱小酒",
+      "price_band": "100ml约25元（2019口径，现价待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": ["01", "02", "03", "04", "05", "06", "09"],
+      "file": "竞品案例/CASE-0024-粱大侠.md",
+      "sources": [
+        "https://www.36kr.com/p/1723727249409",
+        "https://www.jiemian.com/article/2830228.html",
+        "http://m.toutiao.com/group/6903867957181563403/",
+        "https://cj.sina.com.cn/articles/view/1548635291/5c4e4c9b020010o8o"
+      ],
+      "pending": ["当前在售状态与价格度数", "发光结构电池安全与运输认证", "外观专利与IP著作权", "酒体合作与执行标准"]
+    },
+    {
+      "case_id": "CASE-0025",
+      "name": "习酒知交",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "习酒 · 酱香名酒年轻化社交线",
+      "price_band": "未取得可靠售价（待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": ["01", "02", "03", "05", "06", "09"],
+      "file": "竞品案例/CASE-0025-习酒知交.md",
+      "sources": [
+        "http://www.xinhuanet.com/enterprise/20260209/106c7c072b574ae5a0d0977ef19f7d38/c.html"
+      ],
+      "pending": ["各款价格度数容量与标准", "瓶体材质与礼盒结构", "半月瓶专利与字体生肖授权", "佐餐表述依据"]
+    },
+    {
+      "case_id": "CASE-0026",
+      "name": "晓醉气泡白酒",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "晓醉 · 低度气泡配制酒（白酒基底，跨形态参考）",
+      "price_band": "单罐约6.8-9.98元/4罐约29.8元（2021-2022，待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": ["01", "02", "03", "04", "05", "06"],
+      "file": "参考案例/CASE-0026-晓醉气泡白酒.md",
+      "sources": [
+        "https://www.brandstar.com.cn/in-depth/2598",
+        "https://www.foodaily.com/new_products/1383",
+        "https://www.foodtalks.cn/product/3816",
+        "https://k.sina.cn/article_6072594219_169f46f2b00101bufh.html"
+      ],
+      "pending": ["现行经营与各SKU度数配料标准", "铝罐印刷与多连包结构", "第三方联名标识授权关系", "代工与保质期"]
+    },
+    {
+      "case_id": "CASE-0027",
+      "name": "五粮液火星时代果味小酒",
+      "copyright": "仅记录公开来源链接，图片未转载；赛事IP标识版权归权利人，复用授权待核",
+      "brand_category": "五粮液 · 低度果味配制酒/体育IP联名（跨形态参考）",
+      "price_band": "未取得稳定零售价（待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": ["01", "02", "03", "05", "06", "09"],
+      "file": "参考案例/CASE-0027-五粮液火星时代果味小酒.md",
+      "sources": [
+        "https://www.bjnews.com.cn/detail/1779103187129898.html"
+      ],
+      "pending": ["在售状态价格与标准", "礼盒瓶数尺寸材质", "FIFA授权范围与期限", "销售数据原始出处"]
+    },
+    {
+      "case_id": "CASE-0028",
+      "name": "贝瑞甜心",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "贝瑞甜心 · 女性向低度果酒（跨品类参考）",
+      "price_band": "未取得稳定现价（待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": ["01", "02", "03", "05", "06"],
+      "file": "参考案例/CASE-0028-贝瑞甜心.md",
+      "sources": [
+        "https://www.jiemian.com/article/5831628.html",
+        "https://www.36kr.com/p/1144300603442305"
+      ],
+      "pending": ["经营状态与度数配料标准", "瓶型尺寸材质与礼盒", "外观专利与插画版权", "发酵/无添加表述依据"]
+    },
+    {
+      "case_id": "CASE-0029",
+      "name": "江湖乖乖口袋果酒",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "江湖乖乖 · 袋装低度果酒/零食化包装（跨形态参考）",
+      "price_band": "未取得稳定现价（待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": ["01", "02", "03", "04", "06"],
+      "file": "参考案例/CASE-0029-江湖乖乖口袋果酒.md",
+      "sources": [
+        "https://m.thepaper.cn/newsDetail_forward_12821769",
+        "https://www.jiemian.com/article/5831628.html",
+        "https://www.foodtalks.cn/news/5274"
+      ],
+      "pending": ["在售状态与度数标准", "软袋阻氧/吸嘴/耐温结构与保质期", "酒类软包合规与防儿童接触", "盲盒促销规则"]
     }
   ]
 }
