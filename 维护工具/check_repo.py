@@ -9,6 +9,7 @@
 3. 当前文档本地链接、案例一致性与修订备份指纹。
 """
 
+import csv
 import hashlib
 import json
 from collections import Counter
@@ -61,6 +62,8 @@ REQUIRED_DIRS = [
     "08-设计评估与人工门禁",
     "09-品牌叙事与瓶盒协同",
     "10-白酒包装设计项目",
+    "11-法规与标准库",
+    "12-结构与刀版",
     "维护工具",
     "修订记录",
 ]
@@ -89,7 +92,7 @@ def check_manifest() -> list[str]:
         return ["规范清单应为路径数组"]
     expected = {"README.md", "CHANGELOG.md", "10-白酒包装设计项目/00-项目索引与建档规范.md",
                 "维护工具/README.md", "维护工具/check_repo.py", "维护工具/当前规范文件.json"}
-    modules = [d for d in REQUIRED_DIRS if re.match(r"^0[0-9]-", d)]
+    modules = [d for d in REQUIRED_DIRS if re.match(r"^\d{2}-", d)]
     for folder in modules + ["10-白酒包装设计项目/项目模板"]:
         expected.update(p.relative_to(ROOT).as_posix() for p in (ROOT / folder).rglob("*")
                         if p.is_file() and p.suffix in {".md", ".json"})
@@ -162,6 +165,73 @@ def check_archive() -> list[str]:
             if actual.get(p) != hashes.get(p)]
 
 
+CSV_SPECS = [
+    ("11-法规与标准库/标准索引.csv", "std_id", "STD-", True,
+     ["code", "title", "status", "scope"]),
+    ("12-结构与刀版/结构索引.csv", "struct_id", "STRUCT-", True,
+     ["family", "object", "confirmed"]),
+    ("04-材料工艺与供应链/材料选型.csv", "mat_id", "MAT-", True,
+     ["family", "candidate_use", "verify"]),
+    ("08-设计评估与人工门禁/人工评估表.csv", "pack_id", None, False,
+     ["维度", "证据", "1分", "3分", "5分"]),
+]
+
+
+def _read_csv(rel: str) -> tuple[list[str], list[dict]]:
+    path = ROOT / rel
+    if not path.is_file():
+        return [], []
+    with path.open(encoding="utf-8-sig", newline="") as fh:
+        reader = csv.DictReader(fh)
+        return (reader.fieldnames or []), list(reader)
+
+
+def check_csv() -> list[str]:
+    errors: list[str] = []
+    for rel, id_col, prefix, unique, required in CSV_SPECS:
+        header, rows = _read_csv(rel)
+        if not header:
+            errors.append(f"数据表缺失或为空：{rel}")
+            continue
+        missing = [c for c in [id_col, *required] if c not in header]
+        if missing:
+            errors.append(f"{rel} 缺少列：{', '.join(missing)}")
+            continue
+        ids: list[str] = []
+        for row in rows:
+            cid = (row.get(id_col) or "").strip()
+            if not cid:
+                errors.append(f"{rel} 存在空 {id_col} 行")
+                continue
+            if prefix and not cid.startswith(prefix):
+                errors.append(f"{rel} 编号格式错误：{cid}")
+            ids.append(cid)
+            for col in required:
+                if not (row.get(col) or "").strip():
+                    errors.append(f"{rel} 中 {cid} 的 {col} 为空")
+        if unique:
+            dup = [x for x, n in Counter(ids).items() if n > 1]
+            if dup:
+                errors.append(f"{rel} 编号重复：{', '.join(dup)}")
+
+    ds_dir = ROOT / "07-竞品与案例库/竞品案例"
+    for ds in ds_dir.glob("*-数据集.csv"):
+        header, rows = _read_csv(ds.relative_to(ROOT).as_posix())
+        if not header or "case_id" not in header or "row_id" not in header:
+            errors.append(f"案例数据集列缺失：{ds.name}")
+            continue
+        stem = ds.name.split("-数据集.csv")[0]
+        for row in rows:
+            cid = (row.get("case_id") or "").strip()
+            if not re.fullmatch(r"CASE-\d{4}", cid):
+                errors.append(f"{ds.name} 案例编号格式错误：{cid}")
+            if not (row.get("row_id") or "").strip():
+                errors.append(f"{ds.name} 存在空 row_id")
+            if cid and not stem.startswith(cid):
+                errors.append(f"{ds.name} 文件名与案例编号不符：{cid}")
+    return errors
+
+
 def check_links() -> list[str]:
     errors: list[str] = []
     md_files = [p for p in ROOT.rglob("*.md") if p.relative_to(ROOT).parts[0] not in {"_ref_xinxin", "修订记录", ".git"}]
@@ -182,6 +252,7 @@ def main() -> int:
     errors += check_required()
     errors += check_manifest()
     errors += check_cases()
+    errors += check_csv()
     errors += check_archive()
     errors += check_links()
 

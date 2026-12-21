@@ -1,0 +1,84 @@
+{
+  "style_id": "STYLE-0001",
+  "style_name": "清透冰感",
+  "version": "v1.0",
+  "status": "研究提案，未实物复核",
+  "source_case": "CASE-0002",
+  "copyright": "仅记录公开研究线索，未取得原图授权，不构成生产复用许可；待核",
+  "task_type": "visual_style_cloning",
+  "format": {
+    "aspect_ratio": "main",
+    "orientation": "竖向",
+    "single_form": "瓶身主视觉"
+  },
+  "style_identity": {
+    "art_source": "清冷通透的冰雪母题与现代极简包装语言",
+    "style_category": "年轻潮流 / 现代极简",
+    "medium": "无色透明玻璃容器与克制标签"
+  },
+  "color_system": {
+    "primary": "无色透明 / 浅冰蓝（待核色值）",
+    "secondary": "冷白、银灰切面反光",
+    "accent": "少量金色点缀（瓶盖，克制使用）",
+    "proportion": "大面积透明留白，强调色稀少"
+  },
+  "lighting_system": {
+    "light_type": "柔和侧光与环境折射",
+    "contrast": "中低对比，避免重影",
+    "ambient_reflection": "切面与瓶身形成细碎高光"
+  },
+  "composition_system": {
+    "layout": "主体居中，轮廓完整",
+    "negative_space": "瓶身大面积留白，信息集中于标签区",
+    "subject_position": "一级主体为瓶身轮廓，二级为雪花纹理"
+  },
+  "scale_system": {
+    "environment_ratio": "瓶身与展示面留白充足",
+    "subject_ratio": "瓶身为绝对主体，背景低信息"
+  },
+  "painting_language": {
+    "brushwork": "概括干净，避免写实照片化堆砌",
+    "edge": "主体边缘清晰，远景融合",
+    "finish": "主体完成度高，背景保持低细节"
+  },
+  "material_system": {
+    "material_type": "透明玻璃、切面金属盖、素面标签纸",
+    "texture_parameter": "通透折射、冷光表面，不做磨砂厚涂"
+  },
+  "subject_system": {
+    "form": "冰岩轮廓瓶身 + 雪花浮雕",
+    "material": "透明玻璃与金色切面盖",
+    "color": "冷白透明为主，金色少量",
+    "action": "静态陈列，可被摇瓶动态带出酒花"
+  },
+  "anchor_system": {
+    "primary_anchor": "透明切面瓶轮廓",
+    "secondary_structure": "雪花浮雕纹理与瓶盖切面",
+    "tertiary_detail_color": "金色盖面点缀"
+  },
+  "tension_system": {
+    "scale_tension": "通透轮廓与克制信息的平衡",
+    "color_tension": "冷调透明与少量金色对比",
+    "motion_tension": "静态瓶身与摇瓶下雪的动态玩法",
+    "virtual_real_tension": "背景弱化，主体突出",
+    "density_tension": "信息集中于标签区，瓶身留白",
+    "boundary_tension": "轮廓完整，避免装饰溢出贴面"
+  },
+  "locked": [
+    "透明留白为主、强调色稀少的色彩关系",
+    "瓶身轮廓为一级识别，雪花纹理为二级识别",
+    "主体清晰、背景低信息的完成度分层"
+  ],
+  "adaptive": [
+    "雪花母题的具体形态与排布",
+    "标签文字内容与瓶身切面位置",
+    "金色点缀的面积与位置"
+  ],
+  "negative_prompt": [
+    "磨砂厚重质感",
+    "大面积烫金与繁杂纹样",
+    "文字被浮雕或切面反光遮挡",
+    "借用原品牌外形、字标与配色组合"
+  ],
+  "notes": "本母版为从公开线索推导的研究提案，未实物复核；固定项表达视觉关系，未锁定未经验证的专色、模深与字号。"
+}
