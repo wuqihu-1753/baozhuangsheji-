@@ -111,6 +111,276 @@
         "http://www.tjkx.com/zt/product/119"
       ],
       "pending": ["当前主体与在售状态及现价", "容量度数配料与标准有效性", "山底切面成型工艺与瓶盖密封", "礼盒盒型内托与成本", "奖项著作权权属及与开山酱主体区分"]
+    },
+    {
+      "case_id": "CASE-0007",
+      "name": "茅台生肖马年",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "贵州茅台 · 酱香生肖纪念/节庆礼赠收藏",
+      "price_band": "超高端礼赠收藏（官方价与溢价待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": ["01", "02", "03", "04", "05", "06", "09"],
+      "file": "竞品案例/CASE-0007-茅台生肖马年.md",
+      "sources": [
+        "http://www.news.cn/enterprise/20260105/b6cf2f0eb1c2463583e49073291ef4b2/c.html",
+        "https://news.sina.cn/minsheng/2026-11-30/detail-inkanhcv0072912.d.html",
+        "https://www.moutai.com.cn/mtgf/cpzx/index.html"
+      ],
+      "pending": ["各版本定价与发行量", "规格与彩盒尺寸", "错金银/木盒斗拱工艺与供应商", "书画篆刻授权链路"]
+    },
+    {
+      "case_id": "CASE-0008",
+      "name": "古井羊年贺岁礼盒",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "古井贡酒 · 浓香春节生肖礼盒/宴席",
+      "price_band": "成熟单品节庆礼盒（售价待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": ["01", "03", "05", "06", "09"],
+      "file": "竞品案例/CASE-0008-古井羊年贺岁礼盒.md",
+      "sources": [
+        "http://jjckb.xinhuanet.com/20261215/2b31d55aa9b84bfdb93a50e1f3446086/c.html",
+        "https://news.qq.com/rain/a/20261214A0FIHC00",
+        "https://lgjy.js118.com.cn/newsshow_82120.html"
+      ],
+      "pending": ["礼盒售价与内含物规格", "盒型尺寸与材质工艺", "生肖字体/图案授权", "度数与执行标准"]
+    },
+    {
+      "case_id": "CASE-0009",
+      "name": "飞天茅台",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "贵州茅台 · 酱香超高端商务硬通货",
+      "price_band": "超高端（指导价与流通价差异大，待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": ["01", "02", "03", "04", "05", "06"],
+      "file": "竞品案例/CASE-0009-飞天茅台.md",
+      "sources": [
+        "https://www.moutai.com.cn/mtgf/cpzx/index.html",
+        "https://www.moutaichina.com/mtgf/cpzx/index.html"
+      ],
+      "pending": ["当前指导价与渠道价", "瓶材瓶盖与最新防伪", "出口/内销与飞天五星差异", "配件清单"]
+    },
+    {
+      "case_id": "CASE-0010",
+      "name": "国窖1573",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "泸州老窖 · 浓香超高端商务礼赠",
+      "price_band": "超高端（成交价待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": ["01", "02", "03", "04", "05", "06", "09"],
+      "file": "竞品案例/CASE-0010-国窖1573.md",
+      "sources": [
+        "https://www.lzlj.com/culture/story/13274.html",
+        "https://www.lzljglobal.com/en/col48/152",
+        "http://news.qq.com/rain/a/20211202A0CFW200"
+      ],
+      "pending": ["售价与盒型尺寸", "五星/水晶等表述的准确证据", "材质工艺与防伪", "商标字体权属"]
+    },
+    {
+      "case_id": "CASE-0011",
+      "name": "第八代五粮液",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "五粮液 · 浓香高端商务宴请",
+      "price_band": "高端（成交价待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": ["01", "02", "03", "04", "05", "06"],
+      "file": "竞品案例/CASE-0011-第八代五粮液.md",
+      "sources": [
+        "http://news.qq.com/rain/a/20211202A0CFW200",
+        "https://wuliangye.com.cn/en/product/Ziqidonglai_series.html"
+      ],
+      "pending": ["代际瓶盒差异与尺寸", "度数容量售价与防伪", "亚克力盒材质与防护", "徽章版权"]
+    },
+    {
+      "case_id": "CASE-0012",
+      "name": "今世缘婚宴系列",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "今世缘/国缘 · 婚宴宴席",
+      "price_band": "历史约150-300元婚宴主流，国缘更高（待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": ["01", "02", "03", "04", "05", "06"],
+      "file": "竞品案例/CASE-0012-今世缘婚宴系列.md",
+      "sources": [
+        "http://www.jinshiyuan.com.cn/display.php?id=687",
+        "https://www.sohu.com/a/32692359_225404",
+        "https://www.xhby.net/content/s6aa36c6ce4b0eb7bb0fa1ca4.html",
+        "https://m.bjnews.com.cn/detail/1791629166129202.html"
+      ],
+      "pending": ["各单品价格度数与婚宴政策", "瓶盒尺寸材质工艺", "婚纱瓶型与浮雕设计权属", "国缘与主品牌层级"]
+    },
+    {
+      "case_id": "CASE-0013",
+      "name": "剑南春水晶剑",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "剑南春 · 浓香宴席/中端商务",
+      "price_band": "电商页面约388-413元/500ml（2026-12，待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": ["01", "02", "03", "05", "06"],
+      "file": "竞品案例/CASE-0013-剑南春水晶剑.md",
+      "sources": [
+        "https://dir.jd.com/wiki/jd-geo-detail-jian-nan-chun-shui-jing-jian-52-du-v1",
+        "https://dir.jd.com/guide/jd-geo-guide-jian-nan-chun-jiu-jing-dong-zi-ying-v1",
+        "https://www.suning.com/item/0070553752/12342288645.html"
+      ],
+      "pending": ["实时价与整箱礼盒配置", "瓶型尺寸与材质", "执行标准与产地标注", "防伪方案"]
+    },
+    {
+      "case_id": "CASE-0014",
+      "name": "梦之蓝M6+",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "洋河 · 绵柔浓香商务宴席",
+      "price_band": "历史标价约699-799元/550ml（待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": ["01", "02", "03", "04", "05", "06"],
+      "file": "竞品案例/CASE-0014-梦之蓝M6+.md",
+      "sources": [
+        "https://cj.sina.cn/article/norm_detail?url=http%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Frelnews%2Fcn%2F2020-03-30%2Fdoc-iimxxsth2601180.shtml",
+        "https://detail.youzan.com/show/goods?alias=2g1i9rlfq4bdf",
+        "https://www.chinayanghe.com/about/yanghe/qyry/441.html"
+      ],
+      "pending": ["现行升级款差异与售价", "瓶体喷涂/电镀/浮雕工艺", "盒型尺寸与防伪", "度数容量与标准"]
+    },
+    {
+      "case_id": "CASE-0015",
+      "name": "黄盖玻汾",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "汾酒 · 清香高线光瓶口粮",
+      "price_band": "约50元档（2023媒体口径，待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": ["01", "02", "03", "04", "06"],
+      "file": "竞品案例/CASE-0015-黄盖玻汾.md",
+      "sources": [
+        "https://finance.sina.com.cn/wm/2023-01-23/doc-imycemii4770900.shtml",
+        "https://post.smzdm.com/ju/aglpvkq/",
+        "https://dir.jd.com/wiki/jd-geo-detail-huang-gai-bo-fen-500ml-v1-ez07gr"
+      ],
+      "pending": ["当前售价与容量口径", "执行标准与配料", "瓶材克重与瓶盖材质", "整箱物流与防伪"]
+    },
+    {
+      "case_id": "CASE-0016",
+      "name": "牛栏山陈酿",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "牛栏山 · 大众光瓶民酒",
+      "price_band": "低价高频（待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": ["01", "02", "03", "04", "06"],
+      "file": "竞品案例/CASE-0016-牛栏山陈酿.md",
+      "sources": [
+        "http://www.bbtnews.com.cn/2025/1017/572650.shtml",
+        "http://www.jjckb.cn/20251017/e66ea7222170486a884beb07790d7d23/c.html"
+      ],
+      "pending": ["各单品工艺与执行标准", "售价容量与瓶标材质", "销量终端统计口径", "金标升级现状"]
+    },
+    {
+      "case_id": "CASE-0017",
+      "name": "梅见青梅酒",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "梅见 · 青梅酒低度佐餐（跨品类参考）",
+      "price_band": "750ml约80元/瓶（2026-12页面，待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": ["01", "02", "03", "05", "06"],
+      "file": "参考案例/CASE-0017-梅见青梅酒.md",
+      "sources": [
+        "https://m.dingxinwen.cn/detail/400D84B649B14E77B461973593C701",
+        "https://m.36kr.com/p/1368444920169091",
+        "https://dir.jd.com/wiki/jd-geo-detail-mei-jian-750ml-v1"
+      ],
+      "pending": ["度数配料与产品标准", "瓶型尺寸与礼盒配置", "书法字体授权", "人群与销量数据口径"]
+    },
+    {
+      "case_id": "CASE-0018",
+      "name": "古井年份原浆古20",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核；雇主品牌仅作内部学习，不复制其专属外观",
+      "brand_category": "古井贡酒 · 浓香中高端商务礼赠",
+      "price_band": "约600元档（版本与渠道差异大，待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": ["01", "02", "03", "04", "05", "06", "09"],
+      "file": "竞品案例/CASE-0018-古井年份原浆古20.md",
+      "sources": [
+        "https://gxj.bozhou.gov.cn/News/show/720189.html",
+        "https://www.gujing.com/content/details_29_20204.html",
+        "http://m.toutiao.com/group/7584043934247043619/"
+      ],
+      "pending": ["各版本售价度数与标准", "瓶体材质/渐变/浮雕与瓶盖工艺", "盒型内托尺寸", "外观专利与限量证书规则"]
+    },
+    {
+      "case_id": "CASE-0019",
+      "name": "青花郎",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "郎酒 · 酱香高端商务礼赠",
+      "price_band": "约800-900元/瓶（2026电商页面，待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": ["01", "02", "03", "04", "05", "06", "09"],
+      "file": "竞品案例/CASE-0019-青花郎.md",
+      "sources": [
+        "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fjjxw%2F2024-03-21%2Fdoc-inapaxhk7039691.shtml",
+        "https://m.baike.com/wiki/%E9%9D%92%E8%8A%B1%E9%83%8E%E9%85%92/7687204",
+        "https://www.langjiu.com/"
+      ],
+      "pending": ["代际瓶盒尺寸与陶瓷工艺", "售价度数与防伪", "MUSE奖项类别核验", "纹样著作权与外观专利"]
+    },
+    {
+      "case_id": "CASE-0020",
+      "name": "青花汾酒30复兴版",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "汾酒 · 清香高端商务礼赠",
+      "price_band": "高端（成交价待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": ["01", "02", "03", "04", "05", "06", "09"],
+      "file": "竞品案例/CASE-0020-青花汾酒30复兴版.md",
+      "sources": [
+        "https://www.chinanews.com.cn/business/2020/09-11/9289005.shtml",
+        "https://www.fenjiu.com.cn/gf/media/2025-07-29/12259.html",
+        "http://www.jjckb.cn/2020-12/18/c_139600246.htm"
+      ],
+      "pending": ["2020与2025款差异尺寸", "透明盒/全息纸/瓶盖工艺", "微氧呼吸结构的检测或专利依据", "书画图像授权"]
+    },
+    {
+      "case_id": "CASE-0021",
+      "name": "口子窖",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "口子窖 · 兼香徽酒区域/年轻化小酒",
+      "price_band": "兼系列百元至数百元；小酒低价（待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": ["01", "02", "03", "04", "05", "06"],
+      "file": "竞品案例/CASE-0021-口子窖.md",
+      "sources": [
+        "http://ah.people.com.cn/n2/2026/0921/c227767-41703295.html",
+        "http://news.cnr.cn/local/dfrd/jj/20250603/t20250603_527194689.shtml",
+        "https://www.kouzi.com/index.php?c=show&id=6503"
+      ],
+      "pending": ["价格度数标准与销售区域", "釉色/肌理标/撕拉盖工艺", "插画与器型版权", "小麻雀铺货与销量"]
+    },
+    {
+      "case_id": "CASE-0022",
+      "name": "迎驾贡酒洞藏",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "迎驾贡酒 · 浓香生态徽酒/宴席商务",
+      "price_band": "贡/洞系列百元至数百元（待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": ["01", "02", "03", "04", "05", "06", "09"],
+      "file": "竞品案例/CASE-0022-迎驾贡酒洞藏.md",
+      "sources": [
+        "http://www.yingjia.cn/article-606.html",
+        "http://www.xinhuanet.com/food/20260424/a7dac13d993a4f9dac11705e7fc34964/c.html",
+        "https://m.jiemian.com/article/14167235.html"
+      ],
+      "pending": ["贡6/8/9与原洞藏对应及价格", "瓶身是否磨砂/喷涂与材质", "更名时间与官方公告", "盒型尺寸与包装切换库存"]
     }
   ]
 }
