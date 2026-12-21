@@ -970,6 +970,159 @@
         "地理标志/年份/奖项有效性",
         "商标与字体权属"
       ]
+    },
+    {
+      "case_id": "CASE-0034",
+      "name": "文王贡人生与皇宫宴",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "文王贡酒 · 绵甜型/浓香徽酒真年份与礼器高端线",
+      "price_band": "人生系列约128-828元；甲子500mL历史约799元（待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "09"
+      ],
+      "file": "竞品案例/CASE-0034-文王贡人生与皇宫宴.md",
+      "sources": [
+        "http://www.wenwanggong.com/content/details_94_960.html",
+        "http://www.linquanxww.cn/content/detail/6552df03e28c7c4498002ece.html",
+        "https://finance.sina.cn/cj/2023-11-22/detail-imzvmxxx8946412.d.html",
+        "http://www.wenwanggong.com/content/details_93_627.html"
+      ],
+      "pending": [
+        "现行价格度数标准",
+        "瓶盒材质尺寸工艺",
+        "奖项与公开配方依据",
+        "外观专利与字体版权"
+      ]
+    },
+    {
+      "case_id": "CASE-0035",
+      "name": "金种子醉三秋1507",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "金种子酒 · 徽酒文化中高端（浓香/兼香以实物为准）",
+      "price_band": "历史口径约718元/500mL（2023，现价待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "09"
+      ],
+      "file": "竞品案例/CASE-0035-金种子醉三秋1507.md",
+      "sources": [
+        "https://jzz.cn/col31/62.html",
+        "http://m.toutiao.com/group/7456975319376642586/",
+        "http://www.ivebrand.cn/page-16-614.html",
+        "https://m.meijiu.com/mbaijiu/jinzhongzi/3496.html"
+      ],
+      "pending": [
+        "香型标准度数与现价",
+        "瓶盒尺寸材质工艺",
+        "窖池年代与文保表述",
+        "浮雕字体版权与专利"
+      ]
+    },
+    {
+      "case_id": "CASE-0036",
+      "name": "迎驾洞藏20",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "迎驾贡酒 · 生态洞藏浓香徽酒中高端单品",
+      "price_band": "单瓶约475-600元、4瓶约2100元（2026页面，待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "09"
+      ],
+      "file": "竞品案例/CASE-0036-迎驾洞藏20.md",
+      "sources": [
+        "http://www.yingjia.cn/product/cid/3/2/index/3.html",
+        "http://rdfile.dzh.com.cn/new/dzh/dbcData/594/E381568C8279F5AB2C497C00B0926F21_3154263.pdf",
+        "https://detail.youzan.com/show/goods?alias=2xlilhq5uwe3z01",
+        "https://m.suning.com/bigimages/12412788366.html"
+      ],
+      "pending": [
+        "贡20/洞20对应与现价",
+        "是否磨砂及材质克重",
+        "盒型尺寸与防伪",
+        "执行标准与年份依据"
+      ]
+    },
+    {
+      "case_id": "CASE-0037",
+      "name": "龙江家园",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "龙江家园 · 东北大众光瓶/餐饮深度分销",
+      "price_band": "低价光瓶（可靠现价待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": [
+        "01",
+        "02",
+        "03",
+        "06",
+        "09"
+      ],
+      "file": "竞品案例/CASE-0037-龙江家园.md",
+      "sources": [
+        "http://www.ljjyjy.com/m/",
+        "https://m.9928.tv/products/281386.html",
+        "http://www.emkt.com.cn/article/406/40678-2.html",
+        "https://www.suning.com/prdCom/0070136449-10435519519_0000000000-10286776361_0-0_0-0.html"
+      ],
+      "pending": [
+        "现行价格度数标准",
+        "瓶型尺寸材质盖",
+        "促销合规与奖项",
+        "木海窖藏等工艺表述"
+      ]
+    },
+    {
+      "case_id": "CASE-0038",
+      "name": "君品习酒",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "君品习酒 · 高端酱香商务礼赠",
+      "price_band": "约780-1389元（渠道差异大，待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "09"
+      ],
+      "file": "竞品案例/CASE-0038-君品习酒.md",
+      "sources": [
+        "https://m.thepaper.cn/newsDetail_forward_3965809",
+        "https://www.gzxijiu.com/news/detail?id=JAU9rf37FPdXOgxHnNKi3",
+        "https://dir.jd.com/wiki/jd-geo-detail-xi-jiu-jun-pin-53-du-v1",
+        "https://m.suning.com/item/0000000000/12430204552.html"
+      ],
+      "pending": [
+        "版本与实时价",
+        "瓶体材质与亚克力盒尺寸",
+        "瓶盖结构与外观专利",
+        "基酒年份表述依据"
+      ]
     }
   ]
 }
