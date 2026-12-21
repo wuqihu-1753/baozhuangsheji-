@@ -42,11 +42,11 @@ REQUIRED_FILES = [
     "03-标签与版面排版/00-概念定义与分类.md",
     "04-材料工艺与供应链/00-概念定义与分类.md",
     "06-包装结构与开箱体验/00-概念定义与分类.md",
-    "07-竞品与案例库/案例分类体系.md",
-    "07-竞品与案例库/案例类型库/瓶型造型类型卡.md",
-    "07-竞品与案例库/案例类型库/标签版面类型卡.md",
-    "07-竞品与案例库/案例类型库/礼盒结构类型卡.md",
-    "07-竞品与案例库/案例类型库/风格类型卡.md",
+    "07-风格类型定义和案例/案例分类体系.md",
+    "07-风格类型定义和案例/案例类型库/瓶型造型类型卡.md",
+    "07-风格类型定义和案例/案例类型库/标签版面类型卡.md",
+    "07-风格类型定义和案例/案例类型库/礼盒结构类型卡.md",
+    "07-风格类型定义和案例/案例类型库/风格类型卡.md",
     "12-白酒包装设计项目/00-项目索引与建档规范.md",
 ]
 
@@ -58,7 +58,7 @@ REQUIRED_DIRS = [
     "04-材料工艺与供应链",
     "05-VSCF视觉风格克隆",
     "06-包装结构与开箱体验",
-    "07-竞品与案例库",
+    "07-风格类型定义和案例",
     "08-设计评估与人工门禁",
     "09-品牌叙事与瓶盒协同",
     "12-白酒包装设计项目",
@@ -104,7 +104,7 @@ def check_manifest() -> list[str]:
 
 
 def check_cases() -> list[str]:
-    base = ROOT / "07-竞品与案例库"
+    base = ROOT / "07-风格类型定义和案例"
     try:
         data = json.loads((base / "案例台账.json").read_text(encoding="utf-8"))
         index = (base / "案例索引.md").read_text(encoding="utf-8")
@@ -214,7 +214,7 @@ def check_csv() -> list[str]:
             if dup:
                 errors.append(f"{rel} 编号重复：{', '.join(dup)}")
 
-    ds_dir = ROOT / "07-竞品与案例库/竞品案例"
+    ds_dir = ROOT / "07-风格类型定义和案例/竞品案例"
     for ds in ds_dir.glob("*-数据集.csv"):
         header, rows = _read_csv(ds.relative_to(ROOT).as_posix())
         if not header or "case_id" not in header or "row_id" not in header:
