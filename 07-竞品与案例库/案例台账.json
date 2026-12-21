@@ -1123,6 +1123,158 @@
         "瓶盖结构与外观专利",
         "基酒年份表述依据"
       ]
+    },
+    {
+      "case_id": "CASE-0039",
+      "name": "金沙摘要",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "华润金沙摘要 · 高端文化酱香商务礼赠",
+      "price_band": "高端酱酒（版本差异大，待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "09"
+      ],
+      "file": "竞品案例/CASE-0039-金沙摘要.md",
+      "sources": [
+        "https://www.jinshajiuye.com/zy_1/22.html",
+        "http://zhaiyao.cn/about/113.html",
+        "https://www.shiyetoutiao.cn/article/38910.html",
+        "https://www.zcool.com.cn/work/ZNTIwNzY3MzI=.html"
+      ],
+      "pending": [
+        "各版本现价箱规",
+        "瓶盒材质尺寸与异形工艺",
+        "外观专利与字体版权",
+        "年份与勾调表述依据"
+      ]
+    },
+    {
+      "case_id": "CASE-0040",
+      "name": "茅台1935",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "茅台1935 · 酱香高端商务喜宴",
+      "price_band": "2022指导价1188元；2026电商约765-795元/瓶（待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "09"
+      ],
+      "file": "竞品案例/CASE-0040-茅台1935.md",
+      "sources": [
+        "https://www.moutai.com.cn/mtgf/2024-09/26/article_2024092623250099054.html",
+        "https://sichuan.scol.com.cn/m/amsc/202201/58396172.html",
+        "https://m.suning.com/bigimages/12428693798.html",
+        "https://item.jd.com/product/DWbjIuN8LmkSpz_w7DDcmg.html"
+      ],
+      "pending": [
+        "实时价与整箱价",
+        "瓶体材质浮雕与盒尺寸",
+        "瓶盖结构专利",
+        "奖项与文创授权"
+      ]
+    },
+    {
+      "case_id": "CASE-0041",
+      "name": "五粮液马年生肖酒",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "五粮液生肖纪念酒 · 收藏礼赠（浓香）",
+      "price_band": "高端收藏，官方发售价待核；拍卖价不作零售价",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "06",
+        "09"
+      ],
+      "file": "竞品案例/CASE-0041-五粮液马年生肖.md",
+      "sources": [
+        "https://cbgc.scol.com.cn/news/7081916",
+        "https://view.inews.qq.com/a/20251201A08PNJ00",
+        "https://www.sina.cn/news/detail/5245151170792154.html",
+        "https://product.suning.com/0071456412/12292860714.html"
+      ],
+      "pending": [
+        "官方售价发行量编号规则",
+        "玻璃材质容量密封与尺寸",
+        "造型版权专利",
+        "其他生肖年份参数"
+      ]
+    },
+    {
+      "case_id": "CASE-0042",
+      "name": "泸州老窖生肖礼酒",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "泸州老窖/国窖1573生肖新春礼酒 · 全价位矩阵",
+      "price_band": "小酒至大容量典藏多档（待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "06",
+        "09"
+      ],
+      "file": "竞品案例/CASE-0042-泸州老窖生肖礼酒.md",
+      "sources": [
+        "https://www.lzljglobal.com/col18/92",
+        "http://lzlj.joy169.com/lzlj/20250225/mhtml/page_09_content_20250225010001.htm",
+        "https://news.qq.com/rain/a/20261026A07OE800",
+        "https://www.sctv.com/news/2114625624914571266"
+      ],
+      "pending": [
+        "各款价格度数容量与上市状态",
+        "陶瓷联名授权",
+        "互动底座结构与包装尺寸",
+        "发行量防伪"
+      ]
+    },
+    {
+      "case_id": "CASE-0043",
+      "name": "燃点",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "燃点 · 互联网年轻浓香/低度小瓶",
+      "price_band": "消愁375mL×4约89元（2018，现价待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "09"
+      ],
+      "file": "竞品案例/CASE-0043-燃点.md",
+      "sources": [
+        "https://m.baike.com/wiki/%E7%87%83%E7%82%B9%E7%99%BD%E9%85%92/21598754",
+        "http://www.cnwinenews.com/html/2016/baijiu_0801/100792.html",
+        "https://cj.sina.cn/articles/view/6141084077/16e0981ad01900gw31"
+      ],
+      "pending": [
+        "当前经营与在售SKU",
+        "执行标准配料产地",
+        "金属食品接触合规",
+        "外观专利与现价"
+      ]
     }
   ]
 }
