@@ -1275,6 +1275,191 @@
         "金属食品接触合规",
         "外观专利与现价"
       ]
+    },
+    {
+      "case_id": "CASE-0044",
+      "name": "RIO微醺",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "RIO锐澳 · 低度预调鸡尾酒（跨品类参考）",
+      "price_band": "330mL×6约30元出头（2026页面，待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "09"
+      ],
+      "file": "参考案例/CASE-0044-RIO微醺.md",
+      "sources": [
+        "https://www.rioalc.com/products.html",
+        "https://www.rioalc.com/weixun71f.html?proid=10",
+        "https://www.foodtalks.cn/news/5480",
+        "https://item.jd.com/product/47dgCdS6ILY2Foz9Gv1PUw.html"
+      ],
+      "pending": [
+        "配料保质期与标准",
+        "罐型尺寸印刷工艺",
+        "实时价格销量",
+        "插画IP授权"
+      ]
+    },
+    {
+      "case_id": "CASE-0045",
+      "name": "落饮茶果酒",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "落饮 · 国风茶果酒（跨品类参考）",
+      "price_band": "500mL双瓶组合百元内（待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "09"
+      ],
+      "file": "参考案例/CASE-0045-落饮茶果酒.md",
+      "sources": [
+        "https://www.36kr.com/p/1484025647710344",
+        "https://shenzhen.sina.cn/news/2021-04-03/detail-ikmyaawa5312614.d.html",
+        "https://www.suning.com/itemcanshu/0000000000/12191612107.html",
+        "https://wiki.m.smzdm.com/p/g868mp9/"
+      ],
+      "pending": [
+        "发酵或配制标准",
+        "经营状态与现价",
+        "瓶型尺寸材质",
+        "插画字体版权"
+      ]
+    },
+    {
+      "case_id": "CASE-0046",
+      "name": "狮子歌歌",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "狮子歌歌 · 梅酒果酒IP化（跨品类参考）",
+      "price_band": "500mL约69元（2020，现价待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "09"
+      ],
+      "file": "参考案例/CASE-0046-狮子歌歌.md",
+      "sources": [
+        "https://www.foodtalks.cn/news/3830",
+        "https://m.jiemian.com/article/6137055.html",
+        "https://m.9918.tv/jiage/25411.html",
+        "https://cj.sina.cn/articles/view/1823348853/6cae1875020019guw"
+      ],
+      "pending": [
+        "品牌主体归属",
+        "标准配料保质期",
+        "瓶型尺寸工艺",
+        "IP版权与现价"
+      ]
+    },
+    {
+      "case_id": "CASE-0047",
+      "name": "冰青梅酒",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "圃田冰青 · 发酵青梅酒餐饮佐餐（跨品类参考）",
+      "price_band": "350mL早期约38元（2017，现价待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "09"
+      ],
+      "file": "参考案例/CASE-0047-冰青梅酒.md",
+      "sources": [
+        "https://m.huanqiu.com/article/9CaKrnKasIs",
+        "https://m.36kr.com/p/1722086653953",
+        "https://m.baike.com/wiki/%E5%86%B0%E9%9D%92/19744080",
+        "https://m.suning.com/product/0071076470/11917916093.html"
+      ],
+      "pending": [
+        "经营状态与现价",
+        "发酵标准配料",
+        "地理标志与专利依据",
+        "包装尺寸版权"
+      ]
+    },
+    {
+      "case_id": "CASE-0048",
+      "name": "中国劲酒",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "劲牌中国劲酒 · 蓝帽保健酒合规研究（跨品类参考）",
+      "price_band": "520mL约60元（2026页面，待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": [
+        "03",
+        "04",
+        "05",
+        "06",
+        "09",
+        "10"
+      ],
+      "file": "参考案例/CASE-0048-中国劲酒.md",
+      "sources": [
+        "https://www.jingpai.com/col47/index",
+        "https://www.samr.gov.cn/zt/ndzt/2019n/bjspjsqjxcjwljxyjsckpxc/kpzs/art/2023/art_709f7ff9d0154d4ab8e1107b03a29c10.html",
+        "https://m.thepaper.cn/newsDetail_forward_32126431",
+        "https://m.suning.com/bigimages/12429398651.html"
+      ],
+      "pending": [
+        "批准文号与功能项",
+        "配料推荐量不适宜人群",
+        "实时价格规格",
+        "草本白酒团标范围"
+      ]
+    },
+    {
+      "case_id": "CASE-0049",
+      "name": "三两",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "三两 · 宜宾五粮浓香150mL小瓶白酒",
+      "price_band": "单瓶约12.9元/整箱约115元（历史电商，待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "09"
+      ],
+      "file": "竞品案例/CASE-0049-三两.md",
+      "sources": [
+        "https://post.smzdm.com/p/aqnd5532/",
+        "https://m.sohu.com/a/280288712_170625/",
+        "https://item.jd.com/product/n2rYqBI1fcCCDDvJovolxw.html",
+        "http://cu.manmanbuy.com/discuxiao.aspx?id=5450355"
+      ],
+      "pending": [
+        "运营主体与商标显著性",
+        "执行标准与实时价",
+        "窖龄勾调无添加依据",
+        "瓶型尺寸防伪"
+      ]
     }
   ]
 }
