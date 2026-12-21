@@ -1,0 +1,18 @@
+{
+  "README.md": "69b0439e48e0ee10eda9f7ae692c44aa6e4a6d7e835295d7cfc44e812be25024",
+  "CHANGELOG.md": "96ba25aed912b3e9690eed1cb3417ca9aa633d5a05e629729e55fc37c312053c",
+  "00-设计链路/02-包装与酒瓶设计流程规范.md": "f82327b1e8f24e6f3dc812a9c9cd631182f2420aed4b68c8fd7e6d75cb13c60e",
+  "10-白酒包装设计项目/00-项目索引与建档规范.md": "e46602d784ca407507d9336648dc33ea5b14808a99cd41fb4e731af08fd59da5",
+  "07-竞品与案例库/案例台账.json": "e2db94d62f8ffeacf4eb3280b4ff8dfc5bb3396fee5742bac01482f56d72a2d8",
+  "07-竞品与案例库/案例索引.md": "30dc873f7145ee576e4a82388140407808649b1fb9c31a91e26eacf51b5a06bd",
+  "07-竞品与案例库/案例录入与回写规范.md": "513cfc886c6c80a91284087c4d807b19d3f7430b956cf396d3261b667b8ed3c3",
+  "08-设计评估与人工门禁/前检表模板.md": "124178767ea7e27efce457ffe3a87795807554f5579b8ce388bb656f381edb24",
+  "08-设计评估与人工门禁/终测表模板.md": "d5fa9fe3fdc7f18a7725bc5a85ec862fe643e0d7ce241fae2b35270fb3fca651",
+  "08-设计评估与人工门禁/门禁规则说明.md": "bc178adc344d5caef7a6bd59be19e486c618dbaf5136446df31f995ab313215e",
+  "维护工具/check_repo.py": "41651991981dc5d046412216fbc76a76875ed0b9328be8027a9ccf346208657e",
+  "维护工具/README.md": "737c4a230290b2d4e9b87829530520f7e49eb4565a0db90aea0975b6144831a2",
+  "维护工具/当前规范文件.json": "ddebb03165674babefddc313587f54f4f210b0fadb8dc44011d9194318f3d2c0",
+  "00-设计链路/05-全局术语与系统边界速查.md": "e700a4c28e590528cbaa9fee3cce467312fa16c03d7c2902e48b5925e3f0ed46",
+  "07-竞品与案例库/竞品案例/CASE-0002-冰雪汾酒.md": "439cfadacb2aef9dcf241eece8781484475bc615562dfd019f79203d1e47dc54",
+  "00-设计链路/01-跨系统配合链路.md": "2b5e78dd85d2c5736acbdb2aef6c57d79bbc2cf0bc955fa2c0a5d28efea4aedf"
+}
