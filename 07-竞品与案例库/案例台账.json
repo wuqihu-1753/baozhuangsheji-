@@ -36,6 +36,81 @@
         "https://aiqicha.baidu.com/details/ugknowledge?id=b3c5d223c76a88740e3a9900b37bf975"
       ],
       "pending": ["官方指导价与渠道成交价", "瓶身尺寸重量与盖体材质", "配料/执行标准/基酒复核", "是否存在礼盒套装"]
+    },
+    {
+      "case_id": "CASE-0003",
+      "name": "观云",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "观云 · 浓香型现代简约商务轻饮",
+      "price_band": "历史报道约200-443元/瓶，小瓶不足百元；现价待核",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": ["01", "02", "03", "04", "05", "06"],
+      "file": "竞品案例/CASE-0003-观云.md",
+      "sources": [
+        "https://guanyun.cn/about",
+        "https://guanyun.cn/about/story",
+        "https://www.jiemian.com/article/5786558.html",
+        "https://m.thepaper.cn/newsDetail_forward_10982303",
+        "http://m.gxfin.com/article/finance/cj/default/2021-11-22/5693846.html"
+      ],
+      "pending": ["当前售价与在售系列", "容量度数与执行标准", "现行瓶塞与密封方案", "外盒盒型与内托尺寸", "打样次数等品牌自述证据"]
+    },
+    {
+      "case_id": "CASE-0004",
+      "name": "光良数据瓶",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "光良 · 浓香型高线光瓶/大众自饮",
+      "price_band": "数据瓶约25-75元/500ml（2026-12媒体口径，待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": ["01", "02", "03", "04", "05", "06"],
+      "file": "竞品案例/CASE-0004-光良数据瓶.md",
+      "sources": [
+        "http://news.qq.com/rain/a/20261218A0CZL300",
+        "http://finance.sina.cn/2026-12-18/detail-inkeqcvf5948920.d.html",
+        "https://36kr.com/p/3413524408372612",
+        "https://www.foodtalks.cn/fbifwowfoodawards/gallery/wowpackaging/detail/3309",
+        "http://www.gljy.vip/nd.jsp?id=100"
+      ],
+      "pending": ["当前售价与基酒比例标注", "瓶型尺寸与玻璃材质克重", "59PLUS材质与盒型", "销量网点与奖项权威出处", "联名款标签差异"]
+    },
+    {
+      "case_id": "CASE-0005",
+      "name": "江小白表达瓶",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "江小白 · 小曲清香型年轻社交小酒",
+      "price_band": "小瓶光瓶口粮（现价未取得可靠数据，待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": ["01", "02", "03", "04", "05", "06"],
+      "file": "竞品案例/CASE-0005-江小白表达瓶.md",
+      "sources": [
+        "https://pdf.dfcfw.com/pdf/H3_AP201808311185912428_1.pdf",
+        "https://cj.sina.com.cn/articles/view/1198029974/47687c9601900ga6b",
+        "https://www.growthhk.cn/cgo/product/25293.html",
+        "https://view.inews.qq.com/k/2019012200774200?no-redirect=1"
+      ],
+      "pending": ["当前瓶型材质是否仍含磨砂", "现行容量度数与价格", "纸套结构尺寸与成本数据", "UGC定制功能现状与版权规则", "PURE奖项年份与主体"]
+    },
+    {
+      "case_id": "CASE-0006",
+      "name": "开山",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "开山 · 新中式轻奢白酒/礼盒",
+      "price_band": "历史指导价约428-688元（2018-2020口径，现价待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": ["01", "02", "03", "04", "05", "06", "09"],
+      "file": "竞品案例/CASE-0006-开山.md",
+      "sources": [
+        "https://www.foodaily.com/articles/19936",
+        "https://jiuyejia.com/news/107700",
+        "https://finance.ifeng.com/c/85cZwkhxlf4",
+        "http://m.volcancraft.com/h-nd-52.html",
+        "http://www.tjkx.com/zt/product/119"
+      ],
+      "pending": ["当前主体与在售状态及现价", "容量度数配料与标准有效性", "山底切面成型工艺与瓶盖密封", "礼盒盒型内托与成本", "奖项著作权权属及与开山酱主体区分"]
     }
   ]
 }
