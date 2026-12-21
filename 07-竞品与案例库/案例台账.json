@@ -1586,6 +1586,131 @@
         "广告有效期",
         "原料使用合规"
       ]
+    },
+    {
+      "case_id": "CASE-0054",
+      "name": "谷小酒万里宋境",
+      "copyright": "仅记录公开来源链接与文字分析，未转载图片；IP/商标/造型授权待核",
+      "brand_category": "谷小酒 · 宋韵文创/互联网众筹高端系列",
+      "price_band": "约199–999元（多代际历史口径，现价待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "06",
+        "09"
+      ],
+      "file": "竞品案例/CASE-0054-谷小酒万里宋境.md",
+      "sources": [
+        "https://cj.sina.com.cn/articles/view/1035992921/3dbfff5901900lijj",
+        "http://cn.chinadaily.com.cn/a/202108/30/WS612c7e2ca3101e7ce9761033.html",
+        "https://3g.china.com/jiu/jysx/13003091/20201112/37245632.html",
+        "https://www.bilibili.com/opus/576981143431745900",
+        "https://m.suning.com/item/0000000000/11694219858.html"
+      ],
+      "pending": [
+        "现行在售SKU与实时价格",
+        "陶瓷/骨瓷瓶与金属基座的材质工艺及供应商",
+        "限量编号/收藏证书真实性",
+        "各代际执行标准、SC与配料以实物背标为准",
+        "宋画元素与字体的著作权/授权边界"
+      ]
+    },
+    {
+      "case_id": "CASE-0055",
+      "name": "水井坊三星堆纪念版",
+      "copyright": "仅记录公开来源链接与文字分析，未转载图片；IP/商标/造型授权待核",
+      "brand_category": "水井坊 × CCTV国家宝藏/三星堆 · 博物馆IP高端文创浓香",
+      "price_band": "官方建议约1699元；第三方行情约562–1299元（差异大，待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "06",
+        "09",
+        "10"
+      ],
+      "file": "竞品案例/CASE-0055-水井坊三星堆.md",
+      "sources": [
+        "https://www.swellfun.com/brand/detail/180.html",
+        "https://pcdetail.taobao.com/U1ZIVThyZmo4Mk5IODM3Y0JmZ1lodz09.html",
+        "https://www.yanjiuhome.com/jiu/kc9eg6.html",
+        "https://item.jd.com/product/33eCj_LCpgn_dF02hrvHtQ.html"
+      ],
+      "pending": [
+        "现行官方售价、库存与收藏证书",
+        "国家宝藏/三星堆IP授权范围与期限",
+        "盒型尺寸、材质克重与内托",
+        "执行标准、生产日期与SC以实物为准",
+        "第三方低价与整箱价的渠道/真伪风险"
+      ]
+    },
+    {
+      "case_id": "CASE-0056",
+      "name": "酒城单碗三国盲盒小酒",
+      "copyright": "仅记录公开来源链接与文字分析，未转载图片；IP/商标/造型授权待核",
+      "brand_category": "酒城单碗 × 泸州老窖 · 城市IP/三国盲盒潮玩小酒",
+      "price_band": "盲盒套装价待核；同源锦囊小酒历史约129元/套",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": [
+        "01",
+        "02",
+        "03",
+        "06",
+        "09"
+      ],
+      "file": "竞品案例/CASE-0056-酒城单碗三国盲盒.md",
+      "sources": [
+        "http://sc.people.com.cn/n2/2025/1225/c407319-41454033.html",
+        "https://m.sohu.com/a/1058258218_121106884/",
+        "https://m.meijiu.com/baijiu/19892/"
+      ],
+      "pending": [
+        "盲盒内小酒的酒精度/执行标准/SC/生产主体与具体容量",
+        "套装售价、隐藏款与抽取概率公示",
+        "三国/武侯祠/泸州老窖/单碗各商标与IP授权链条",
+        "消费券等第三方权益规则与有效期",
+        "陶瓷酒器材质与食品接触合规"
+      ]
+    },
+    {
+      "case_id": "CASE-0057",
+      "name": "古井古8敦煌联名礼盒",
+      "copyright": "仅记录公开来源链接与文字分析，未转载图片；IP/商标/造型授权待核",
+      "brand_category": "古井贡酒年份原浆古8 × 敦煌美术研究所 · 艺术IP联名礼盒（雇主品牌，仅内部学习）",
+      "price_band": "52度500mL×2 约478–480元（2026电商页面，待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "06",
+        "09",
+        "10"
+      ],
+      "file": "竞品案例/CASE-0057-古井古8敦煌礼盒.md",
+      "sources": [
+        "https://item.jd.com/product/8mJQDCboQ0M_0X9DfbYi5w.html",
+        "https://detail.youzan.com/show/goods?alias=3ertny8lnncvpzg",
+        "https://www.gujing.com/content/details_29_4414.html",
+        "http://m.shihuo.cn/page/supplierList/3206926635?id=8541846"
+      ],
+      "pending": [
+        "敦煌美术研究所授权范围、期限与联名标识使用规范",
+        "“限量1万盒”口径与编号/证书",
+        "外盒尺寸、纸张克重、印刷与内托工艺",
+        "随盒小酒的规格与产品属性",
+        "GB/T19327、SC11534160000159等以实物背标为准"
+      ]
     }
   ]
 }
