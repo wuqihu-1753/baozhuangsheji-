@@ -1460,6 +1460,132 @@
         "窖龄勾调无添加依据",
         "瓶型尺寸防伪"
       ]
+    },
+    {
+      "case_id": "CASE-0050",
+      "name": "古越龙山",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "古越龙山绍兴黄酒 · 库藏/封坛/高端文化（跨品类参考）",
+      "price_band": "大众至超高端封坛多档（待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "09"
+      ],
+      "file": "参考案例/CASE-0050-古越龙山.md",
+      "sources": [
+        "https://www.shaoxingwine.com.cn/home/index/index.html",
+        "https://app.myzaker.com/news/article.php?pk=6af13f3a8e9f090efc5c845e",
+        "https://emcreative.eastmoney.com/app_fortune/article/index.html?artCode=20260114151031702644840",
+        "https://m.adquan.com/creative/detail/300160"
+      ],
+      "pending": [
+        "度数容量标准价格",
+        "陶瓷尺寸工艺与供应商",
+        "年份国宴非遗依据",
+        "外贸标签合规"
+      ]
+    },
+    {
+      "case_id": "CASE-0051",
+      "name": "米客米酒",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "米客 · 新生代发酵米酒（跨品类参考）",
+      "price_band": "350mL约25元（2018，现价待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "09"
+      ],
+      "file": "参考案例/CASE-0051-米客米酒.md",
+      "sources": [
+        "https://www.foodaily.com/articles/24627",
+        "https://m.pencilnews.cn/p/17396.html",
+        "https://m.36kr.com/p/1722874331137",
+        "https://view.inews.qq.com/a/20210121A02OCX00"
+      ],
+      "pending": [
+        "现行度数标准保质期",
+        "瓶型尺寸喷涂工艺",
+        "实时价格",
+        "商标与外观版权"
+      ]
+    },
+    {
+      "case_id": "CASE-0052",
+      "name": "竹叶青酒",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "汾酒竹叶青 · 露酒/草本风味（跨品类与合规参考）",
+      "price_band": "玻瓶整箱数百元，盒装更高（待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "09",
+        "10"
+      ],
+      "file": "参考案例/CASE-0052-竹叶青酒.md",
+      "sources": [
+        "https://www.fenjiu.com.cn/gf/2025/2026-08-04/%E6%B1%BE%E9%85%92%E6%96%87%E5%8C%962025%E7%AC%AC%E4%BA%8C%E6%9C%9F%281%29.pdf",
+        "https://item.jd.com/product/QF_WD1zxPoRzgvN0j3-2dg.html",
+        "https://item.jd.com/product/h32-RfDJmqRtv0fdfyNK9g.html",
+        "https://m.baike.com/wiki/%E7%AB%B9%E5%8F%B6%E9%9D%92%E9%85%92/1056138"
+      ],
+      "pending": [
+        "执行标准与配料含糖",
+        "是否蓝帽及功能项",
+        "实时价格与尺寸",
+        "出口版标签"
+      ]
+    },
+    {
+      "case_id": "CASE-0053",
+      "name": "椰岛鹿龟酒",
+      "copyright": "仅记录公开来源链接，图片未转载，复用授权待核",
+      "brand_category": "椰岛鹿龟酒 · 蓝帽保健酒长辈礼赠（跨品类与合规参考）",
+      "price_band": "33度500/600mL礼盒多档（待核）",
+      "entry_date": "2026-12-21",
+      "status": "部分待核",
+      "extract_dirs": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "09",
+        "10"
+      ],
+      "file": "参考案例/CASE-0053-椰岛鹿龟酒.md",
+      "sources": [
+        "https://amr.haikou.gov.cn/xxgk/spgsxx/qtgsxx/202411/P020241119587741354089.pdf",
+        "https://amr.hainan.gov.cn/zw/gsgg/bjspgsgg/202012/P020201203635025096330.pdf",
+        "https://amr.haikou.gov.cn/ztzl/zdlyxxgk/qtxx/202602/P020260224342689273724.pdf",
+        "https://m.suning.com/bigimages/10551497854.html"
+      ],
+      "pending": [
+        "现行注册功能与版本差异",
+        "推荐量与价格",
+        "广告有效期",
+        "原料使用合规"
+      ]
     }
   ]
 }
