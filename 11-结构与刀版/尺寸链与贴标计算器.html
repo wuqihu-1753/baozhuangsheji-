@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>尺寸链 · 内托余量 · 贴标周长计算器（教学版）</title>
+<style>
+  :root{
+    --ink:#1f2937; --muted:#6b7280; --line:#d7dce3; --bg:#f5f6f8; --card:#ffffff;
+    --blue:#1d4ed8; --blue-bg:#eff4ff; --red:#b91c1c; --red-bg:#fef2f2;
+    --amber:#92400e; --amber-bg:#fffbeb; --green:#166534; --green-bg:#f0fdf4;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+    line-height:1.55;font-size:14px;}
+  .wrap{max-width:1080px;margin:0 auto;padding:28px 20px 64px;}
+  header h1{font-size:22px;margin:0 0 8px;}
+  .meta{color:var(--muted);font-size:13px;margin-bottom:16px;}
+  .banner{background:var(--amber-bg);border:1px solid #f3e2b8;color:var(--amber);
+    border-radius:10px;padding:12px 14px;font-size:13px;margin-bottom:20px;}
+  .banner b{color:#78350f;}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:18px 18px 20px;margin-bottom:20px;box-shadow:0 1px 2px rgba(16,24,40,.04);}
+  .card h2{font-size:16px;margin:0 0 4px;display:flex;align-items:center;gap:8px;}
+  .card .hint{color:var(--muted);font-size:12.5px;margin:0 0 14px;}
+  .formula{background:#f8fafc;border:1px dashed var(--line);border-radius:8px;
+    padding:8px 12px;font-size:12.5px;color:#334155;margin-bottom:14px;}
+  table{width:100%;border-collapse:collapse;}
+  th,td{padding:8px 8px;border-bottom:1px solid #eceff3;text-align:left;vertical-align:middle;}
+  th{font-size:12px;color:var(--muted);font-weight:600;background:#fafbfc;white-space:nowrap;}
+  td input[type=number],td input[type=text],td select{
+    width:100%;padding:7px 8px;border:1px solid var(--line);border-radius:7px;font-size:13px;background:#fff;color:var(--ink);}
+  td input[type=number]{min-width:78px;}
+  td input:focus,select:focus{outline:2px solid #c7d7fe;border-color:var(--blue);}
+  .part-name{min-width:120px;}
+  .result{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600;}
+  .sub{font-weight:400;color:var(--muted);font-size:12px;}
+  .verdict{border-radius:8px;padding:7px 10px;font-size:12.5px;min-width:170px;}
+  .v-idle{background:#f3f4f6;color:var(--muted);}
+  .v-bad{background:var(--red-bg);color:var(--red);border:1px solid #f3c6c6;}
+  .v-warn{background:var(--amber-bg);color:var(--amber);border:1px solid #ecd9a8;}
+  .v-ok{background:var(--green-bg);color:var(--green);border:1px solid #bfe6cc;}
+  .split{display:flex;gap:6px;align-items:center;flex-wrap:wrap;}
+  .split input{width:64px !important;}
+  .eq{color:var(--muted);}
+  .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;}
+  label.fld{display:block;font-size:12.5px;color:#374151;}
+  label.fld span{display:block;margin-bottom:5px;font-weight:600;}
+  label.fld input{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:8px;font-size:14px;}
+  .big-out{margin-top:14px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;}
+  .out-box{background:var(--blue-bg);border:1px solid #d4e0ff;border-radius:10px;padding:12px 14px;}
+  .out-box .k{font-size:12px;color:#3b5188;}
+  .out-box .v{font-size:22px;font-weight:700;color:var(--blue);font-variant-numeric:tabular-nums;}
+  .out-box .u{font-size:12px;color:#5b6b91;font-weight:400;}
+  .actions{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 10px;}
+  button{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:9px;
+    padding:9px 16px;font-size:13.5px;cursor:pointer;}
+  button.primary{background:var(--blue);border-color:var(--blue);color:#fff;}
+  button:hover{filter:brightness(.97);}
+  .src{font-size:12.5px;color:var(--muted);}
+  .src a{color:var(--blue);text-decoration:none;}
+  .src a:hover{text-decoration:underline;}
+  #copyText{width:100%;height:120px;margin-top:10px;font-family:ui-monospace,Consolas,monospace;
+    font-size:12px;border:1px solid var(--line);border-radius:8px;padding:10px;display:none;}
+  @media print{
+    body{background:#fff;}
+    .wrap{max-width:none;padding:0;}
+    .card{box-shadow:none;break-inside:avoid;}
+    .actions,#copyText{display:none !important;}
+    input,select{border-color:#bbb !important;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>尺寸链 · 内托余量 · 贴标周长计算器</h1>
+    <div class="meta">单位：毫米（mm）；仅在本页浏览器内计算，不上传、不联网、不保存数据。教学估算，非生产刀模。</div>
+  </header>
+
+  <div class="banner">
+    <b>使用边界：</b>本工具只做与 <a href="../12-白酒包装设计项目/项目模板/02-瓶盖酒标与盒托.md">12/02 配合表</a>、
+    <a href="刀版图层与DFM核对表.md">11 DFM 核对表</a> 一致的代数计算；板厚、压线让位、间隙、搭接与公差以刀模厂、包材厂、标签厂和实瓶测量确认为准。
+    几何净空为正<b>不代表</b>通过 G5/G7，仍须白样装配、取瓶、晃动、跌落与运输实测；本工具<b>不计算</b> GB 23350 法定包装空隙率（见
+    <a href="../10-法规与标准库/README.md">10 法规库 STD-0016</a>），工程间隙与法定空隙率不得互相替代。
+  </div>
+
+  <!-- ===== 模块一：内托/盒内净空与余量 ===== -->
+  <section class="card">
+    <h2>一、带盖瓶—内托—盒内净空与余量</h2>
+    <p class="hint">同一截面、同一方向：总余量 R ＝ 成型后最小净空 N − 带盖瓶（含盖顶、凸饰、吊牌、附件）最大外廓 A。只有居中对称时才可平分为两侧；非对称结构请分别填两侧间隙并校验之和。</p>
+    <div class="formula">居中：单侧余量 ＝ R ÷ 2；刚性避让区 R＜0 表示干涉，必须先改结构/内托，不能靠“塞紧”通过；弹性夹持区另核压缩量、夹持力与取出力。</div>
+    <table>
+      <thead>
+        <tr>
+          <th style="min-width:130px">方向 / 部件</th>
+          <th>最大外廓 A</th>
+          <th>成型最小净空 N</th>
+          <th>总余量 R</th>
+          <th style="min-width:210px">分配方式与单侧间隙</th>
+          <th style="min-width:210px">判定（不含实测结论）</th>
+        </tr>
+      </thead>
+      <tbody id="fitRows"></tbody>
+    </table>
+  </section>
+
+  <!-- ===== 模块二：圆柱贴标周长 ===== -->
+  <section class="card">
+    <h2>二、圆柱整圈标周长 / 下料长度估算</h2>
+    <p class="hint">适用于圆柱直身整圈标；锥面、切面、浮雕与异形瓶须按展开图和实瓶试贴修正，不能用本估算替代。</p>
+    <div class="formula">贴标处周长 ≈ π × 贴标处外径 D；下料长度 ≈ 周长 ＋ 搭接/重叠量 − 预留缝宽（口径来自 12/02 第 2 节）。</div>
+    <div class="grid2">
+      <label class="fld"><span>贴标处外径 D（mm，实测）</span><input type="number" id="labelD" step="0.01" placeholder="如 90.0"></label>
+      <label class="fld"><span>搭接 / 重叠量（＋，mm）</span><input type="number" id="labelLap" step="0.1" placeholder="如 8"></label>
+      <label class="fld"><span>预留缝宽（−，mm，无则 0）</span><input type="number" id="labelGap" step="0.1" placeholder="0"></label>
+    </div>
+    <div class="big-out">
+      <div class="out-box"><div class="k">估算周长</div><div class="v"><span id="labelCirc">—</span> <span class="u">mm</span></div></div>
+      <div class="out-box"><div class="k">估算下料长度</div><div class="v"><span id="labelCut">—</span> <span class="u">mm</span></div></div>
+    </div>
+    <p class="hint" style="margin-top:12px">下料高度、起贴基准、搭接方向、曲率变化与接缝位置仍按 <a href="../03-标签与版面排版/01-标签平面展开与印前拼版步骤.md">03 印前拼版步骤</a> 与实贴结果填写。</p>
+  </section>
+
+  <!-- ===== 模块三：内尺寸—制造—外尺寸代数汇总 ===== -->
+  <section class="card">
+    <h2>三、内尺寸 → 制造尺寸 → 外尺寸（代数汇总）</h2>
+    <p class="hint">本模块只做透明加减，不内置“几快板厚”“压线系数”等盒型经验值；板厚、压线让位与外覆盖增量由刀模/包材厂按具体盒型给出，换纸、换盖、换内托后须重算并重打白样。</p>
+    <div class="formula">制造尺寸 M ＝ 内尺寸 I ＋ 板厚与压线让位增量 C；外尺寸 O ＝ M ＋ 外覆盖增量 E。增量可正可负，按厂家尺寸链规则填写。</div>
+    <table>
+      <thead>
+        <tr>
+          <th style="min-width:130px">方向 / 部件</th>
+          <th>内尺寸 I</th>
+          <th>板厚/压线让位 C</th>
+          <th>制造尺寸 M</th>
+          <th>外覆盖增量 E</th>
+          <th>外尺寸 O</th>
+        </tr>
+      </thead>
+      <tbody id="chainRows"></tbody>
+    </table>
+    <p class="hint" style="margin-top:10px">外尺寸用于外箱内径与装箱排列；外箱、堆码与缓冲设计见 <a href="../06-包装结构与开箱体验/README.md">06 包装结构与开箱体验</a>，运输实测见 <a href="../12-白酒包装设计项目/项目模板/03-打样与交付.md">12/03 打样与交付</a>。</p>
+  </section>
+
+  <div class="actions">
+    <button class="primary" type="button" onclick="window.print()">打印 / 另存 PDF</button>
+    <button type="button" id="copyBtn">复制文本结果</button>
+    <button type="button" id="clearBtn">清空输入</button>
+  </div>
+  <textarea id="copyText" readonly></textarea>
+
+  <p class="src">公式与字段来源：
+    <a href="../12-白酒包装设计项目/项目模板/02-瓶盖酒标与盒托.md">12/02 瓶盖酒标与盒托配合表</a> ·
+    <a href="刀版图层与DFM核对表.md">11 刀版图层与 DFM 核对表</a> ·
+    <a href="刀版绘制与打样交接步骤.md">11 打样交接步骤</a>。
+    计算结果须填入项目对应版本的配合表并由责任人签认；本页不产生 G5/G7/G8 人工签名。
+  </p>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var DIRS = ["宽 W","深 D","高 H（含盖顶/提手）","内托型腔","多支间距/隔板"];
+
+  function num(v){ var n = parseFloat(v); return isFinite(n) ? n : null; }
+  function fmt(n,d){ if(n===null||!isFinite(n)) return "—"; var s = n.toFixed(d==null?1:d); if(s==="-0.0"||s==="-0.00") s=(0).toFixed(d==null?1:d); return s; }
+  function el(tag, cls, html){ var e=document.createElement(tag); if(cls)e.className=cls; if(html!=null)e.innerHTML=html; return e; }
+
+  /* ---------- 模块一 ---------- */
+  var fitBody = document.getElementById("fitRows");
+  DIRS.forEach(function(name, idx){
+    var tr = el("tr");
+    tr.innerHTML =
+      '<td><input class="part-name" type="text" value="'+name+'"></td>'+
+      '<td><input type="number" step="0.01" data-k="A" placeholder="0.0"></td>'+
+      '<td><input type="number" step="0.01" data-k="N" placeholder="0.0"></td>'+
+      '<td class="result" data-out="R">—</td>'+
+      '<td>'+
+        '<select data-k="mode">'+
+          '<option value="center">居中对称：单侧自动平分</option>'+
+          '<option value="split">非对称：分别填两侧</option>'+
+        '</select>'+
+        '<div class="split" data-split style="display:none;margin-top:6px">'+
+          '侧1 <input type="number" step="0.01" data-k="s1" placeholder="0">'+
+          '侧2 <input type="number" step="0.01" data-k="s2" placeholder="0">'+
+        '</div>'+
+        '<div class="sub" data-center style="margin-top:6px"></div>'+
+      '</td>'+
+      '<td><div class="verdict v-idle" data-verdict>待填外廓与净空</div></td>';
+    fitBody.appendChild(tr);
+  });
+
+  function recalcFit(tr){
+    var A = num(tr.querySelector('[data-k=A]').value);
+    var N = num(tr.querySelector('[data-k=N]').value);
+    var Rcell = tr.querySelector('[data-out=R]');
+    var centerNote = tr.querySelector('[data-center]');
+    var splitBox = tr.querySelector('[data-split]');
+    var mode = tr.querySelector('[data-k=mode]').value;
+    var verdict = tr.querySelector('[data-verdict]');
+    var s1 = num(tr.querySelector('[data-k=s1]').value);
+    var s2 = num(tr.querySelector('[data-k=s2]').value);
+
+    centerNote.style.display = mode==="center" ? "block" : "none";
+    splitBox.style.display = mode==="split" ? "flex" : "none";
+
+    if(A===null || N===null){
+      Rcell.textContent="—";
+      centerNote.textContent="";
+      verdict.className="verdict v-idle"; verdict.textContent="待填外廓与净空";
+      return {name:tr.querySelector('.part-name').value, A:A,N:N,R:null};
+    }
+    var R = N-A;
+    Rcell.textContent = fmt(R,1);
+
+    if(R < -1e-9){
+      centerNote.textContent="";
+      verdict.className="verdict v-bad";
+      verdict.textContent="干涉 "+fmt(-R,1)+" mm：先改结构/内托/外廓，再进入白样";
+    }else if(mode==="center"){
+      var half=R/2;
+      centerNote.textContent="单侧余量 ≈ "+fmt(half,2)+" mm";
+      verdict.className="verdict v-warn";
+      verdict.textContent="几何间隙非负；仍需核夹持/取瓶、晃动与运输，并以白样实测为准";
+    }else{
+      var txt="";
+      if(s1!==null && s2!==null){
+        var sum=s1+s2, diff=sum-R;
+        if(Math.abs(diff)>0.1){
+          txt="两侧之和 "+fmt(sum,2)+" 与总余量 "+fmt(R,1)+" 相差 "+fmt(diff,2)+" mm";
+          verdict.className="verdict v-bad";
+          verdict.textContent="两侧间隙之和与总余量不一致，检查净空/外廓或输入";
+        }else if(s1<0 || s2<0){
+          verdict.className="verdict v-bad";
+          verdict.textContent="存在负间隙（干涉），先解决结构";
+        }else{
+          txt="侧1 "+fmt(s1,2)+" ＋ 侧2 "+fmt(s2,2)+" ＝ "+fmt(sum,2)+" mm";
+          verdict.className="verdict v-warn";
+          verdict.textContent="非对称间隙已分配；仍需白样验证取瓶、摩擦与晃动";
+        }
+      }else{
+        txt="请填写两侧间隙";
+        verdict.className="verdict v-idle"; verdict.textContent="待填两侧间隙";
+      }
+      centerNote.textContent=txt;
+      if(R>=0 && s1!==null && s2!==null && Math.abs((s1+s2)-R)<=0.1 && s1>=0 && s2>=0){
+        verdict.className="verdict v-warn";
+        verdict.textContent="非对称间隙校验通过；仍需白样与运输实测";
+      }
+    }
+    return {name:tr.querySelector('.part-name').value,A:A,N:N,R:R,mode:mode,s1:s1,s2:s2};
+  }
+
+  /* ---------- 模块二 ---------- */
+  var dEl=document.getElementById("labelD"),
+      lapEl=document.getElementById("labelLap"),
+      gapEl=document.getElementById("labelGap"),
+      circOut=document.getElementById("labelCirc"),
+      cutOut=document.getElementById("labelCut");
+  function recalcLabel(){
+    var D=num(dEl.value), lap=num(lapEl.value)||0, gap=num(gapEl.value)||0;
+    if(D===null){circOut.textContent="—";cutOut.textContent="—";return null;}
+    var c=Math.PI*D, cut=c+lap-gap;
+    circOut.textContent=fmt(c,1);
+    cutOut.textContent=fmt(cut,1);
+    return {D:D,circ:c,lap:lap,gap:gap,cut:cut};
+  }
+
+  /* ---------- 模块三 ---------- */
+  var chainBody=document.getElementById("chainRows");
+  DIRS.forEach(function(name){
+    var tr=el("tr");
+    tr.innerHTML=
+      '<td><input class="part-name" type="text" value="'+name+'"></td>'+
+      '<td><input type="number" step="0.01" data-k="I" placeholder="0.0"></td>'+
+      '<td><input type="number" step="0.01" data-k="C" placeholder="0.0"></td>'+
+      '<td class="result" data-out="M">—</td>'+
+      '<td><input type="number" step="0.01" data-k="E" placeholder="0.0"></td>'+
+      '<td class="result" data-out="O">—</td>';
+    chainBody.appendChild(tr);
+  });
+  function recalcChain(tr){
+    var I=num(tr.querySelector('[data-k=I]').value);
+    var C=num(tr.querySelector('[data-k=C]').value)||0;
+    var E=num(tr.querySelector('[data-k=E]').value)||0;
+    var mCell=tr.querySelector('[data-out=M]'), oCell=tr.querySelector('[data-out=O]');
+    if(I===null){mCell.textContent="—";oCell.textContent="—";return null;}
+    var M=I+C, O=M+E;
+    mCell.textContent=fmt(M,1); oCell.textContent=fmt(O,1);
+    return {name:tr.querySelector('.part-name').value,I:I,C:C,M:M,E:E,O:O};
+  }
+
+  function collect(){
+    var fits=[], labels, chains=[];
+    Array.prototype.forEach.call(fitBody.querySelectorAll("tr"),function(tr){fits.push(recalcFit(tr));});
+    labels=recalcLabel();
+    Array.prototype.forEach.call(chainBody.querySelectorAll("tr"),function(tr){chains.push(recalcChain(tr));});
+    return {fits:fits,label:labels,chains:chains};
+  }
+  document.addEventListener("input",collect);
+  document.addEventListener("change",collect);
+  collect();
+
+  /* ---------- 复制 / 清空 ---------- */
+  var copyBtn=document.getElementById("copyBtn"),
+      copyText=document.getElementById("copyText"),
+      clearBtn=document.getElementById("clearBtn");
+
+  function buildText(){
+    var d=collect(), L=[];
+    L.push("尺寸链/净空/贴标计算结果（教学估算，单位 mm，未替代 G5/G7 签认）");
+    L.push("日期："+new Date().toLocaleString());
+    L.push("");
+    L.push("【净空与余量】");
+    d.fits.forEach(function(r){
+      if(!r || r.R===null) return;
+      var line=r.name+"：外廓 "+fmt(r.A,1)+" / 净空 "+fmt(r.N,1)+" / 总余量 "+fmt(r.R,1);
+      if(r.mode==="center") line+=" / 单侧 "+fmt(r.R/2,2);
+      else if(r.s1!==null&&r.s2!==null) line+=" / 侧1 "+fmt(r.s1,2)+" 侧2 "+fmt(r.s2,2);
+      if(r.R<0) line+=" / 判定：干涉";
+      L.push(line);
+    });
+    if(d.label){
+      L.push("");
+      L.push("【圆柱贴标估算】D="+fmt(d.label.D,1)+" 周长="+fmt(d.label.circ,1)+
+        " 搭接+"+fmt(d.label.lap,1)+" 留缝-"+fmt(d.label.gap,1)+" 下料长度="+fmt(d.label.cut,1));
+    }
+    L.push("");
+    L.push("【尺寸链代数汇总】");
+    d.chains.forEach(function(r){
+      if(!r) return;
+      L.push(r.name+"：内 "+fmt(r.I,1)+" +让位 "+fmt(r.C,1)+" =制造 "+fmt(r.M,1)+
+        "；+外覆盖 "+fmt(r.E,1)+" =外 "+fmt(r.O,1));
+    });
+    L.push("");
+    L.push("注：板厚/压线/间隙/搭接以厂家与实瓶确认为准；法定包装空隙率另按 GB 23350 核算。");
+    return L.join("\n");
+  }
+
+  copyBtn.addEventListener("click",function(){
+    var txt=buildText();
+    copyText.style.display="block"; copyText.value=txt;
+    function ok(){ copyBtn.textContent="已复制"; setTimeout(function(){copyBtn.textContent="复制文本结果";},1600); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(ok).catch(function(){copyText.select();});
+    }else{ copyText.select(); try{document.execCommand("copy");ok();}catch(e){} }
+  });
+
+  clearBtn.addEventListener("click",function(){
+    document.querySelectorAll("input[type=number]").forEach(function(i){i.value="";});
+    document.querySelectorAll("select").forEach(function(s){s.value="center";});
+    collect();
+  });
+})();
+</script>
+</body>
+</html>
